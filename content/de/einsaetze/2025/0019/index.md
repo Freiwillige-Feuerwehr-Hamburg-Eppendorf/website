@@ -1,7 +1,7 @@
 ---
 title: Feuer auf Restaurantschiff
 date: 2025-09-08 23:46:00
-thumbnail: img/einsaetze/2025/0019.jpg
+thumbnail: img/2025-0019-01.jpg
 tag: FEUWA2
 ---
 Am späten Montagabend, den 08.09.2025 gegen 23:45 Uhr wurde der gesamte Technische Zug der FF Eppendorf gemeinsam mit dem WLF samt AB Hafen und dem Einsatzmodul Cobra zu einem gemeldeten Feuer auf einem Restaurantschiff an die Binnenalster in die Hamburger City alarmiert.

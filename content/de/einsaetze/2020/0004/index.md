@@ -1,7 +1,7 @@
 ---
 title: FF Eppendorf unterstützt bei Feuer in Fuhlsbüttel
 date: 2020-03-01 16:00:00
-thumbnail: img/einsaetze/2020/0004.jpg
+thumbnail: img/2020-0004-00.jpg
 ---
 
 Hamburg-Fuhlsbüttel, Feuer, 26.02.2020

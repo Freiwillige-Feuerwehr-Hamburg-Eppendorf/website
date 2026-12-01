@@ -1,7 +1,7 @@
 ---
 title: 20 Meter hoher Ahorn mit Kronenbruch
 date: 2025-07-02 21:12:00
-thumbnail: img/einsaetze/2025/0013.jpg
+thumbnail: img/2025-0013-01.jpg
 tag: DRZF
 ---
 

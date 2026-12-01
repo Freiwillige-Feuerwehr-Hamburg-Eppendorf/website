@@ -1,7 +1,7 @@
 ---
 title: Baum stürzt auf Hausdach
 date: 2019-10-18 00:00:00
-thumbnail: img/einsaetze/2019/0015.jpg
+thumbnail: img/2019-0015-00.jpg
 ---
 
 Hamburg Langenhorn, Baum droht zu fallen, 10.10.2019

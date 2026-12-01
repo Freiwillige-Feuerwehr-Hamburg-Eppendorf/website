@@ -1,7 +1,7 @@
 ---
 title: Tiefbauunfall mit intensiven Sicherungsmaßnahmen
 date: 2020-03-22 17:38:37
-thumbnail: img/einsaetze/2020/0009.jpg
+thumbnail: img/2020-0009-00.jpg
 ---
 
 Hamburg-Eimsbüttel, Personen verschüttet, 18.03.2020

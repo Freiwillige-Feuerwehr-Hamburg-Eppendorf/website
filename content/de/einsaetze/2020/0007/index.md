@@ -1,7 +1,7 @@
 ---
 title: Zwei Einsätze in der KW 11
 date: 2020-03-15 16:21:06
-thumbnail: img/einsaetze/2020/0007.jpg
+thumbnail: img/2020-0007-00.jpg
 ---
 
 Hamburg-Dulsberg, LKW-Unfall, 09.03.2020

@@ -1,7 +1,7 @@
 ---
 title: Be- und Entlüftung nach Kellerbrand
 date: 2019-03-21 00:00:00
-thumbnail: img/einsaetze/2019/0004.jpg
+thumbnail: img/2019-0004-00.jpg
 ---
 
 Hamburg Barmbek-Nord, Feuer, 18.03.2019, 16:39 Uhr

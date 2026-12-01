@@ -1,7 +1,7 @@
 ---
 title: Unterstützung bei LKW-Brand auf BAB
 date: 2021-05-30 16:08:28
-thumbnail: img/einsaetze/2021/0005.jpg
+thumbnail: img/2021-0005-00.jpg
 ---
 
 Mittwoch, 19.05.2021: Die FF Eppendorf war über mehrere Stunden beim Brand (Feuer auf BAB) zweier LKW-Zugmaschinen auf einem Tiefladeanhänger auf der BAB A24 in Höhe der AS-Jenfeld in Fahrtrichtung Hamburg im Einsatz.

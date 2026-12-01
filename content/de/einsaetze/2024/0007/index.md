@@ -1,7 +1,7 @@
 ---
 title: Ausgedehnter Dachgeschoßbrand in Zweifamilienhaus
 date: 2024-10-01 13:27:00
-thumbnail: img/einsaetze/2024/0007.jpg
+thumbnail: img/2024-0007-01.jpg
 tag: FEU2
 ---
 

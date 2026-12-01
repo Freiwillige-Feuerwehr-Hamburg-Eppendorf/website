@@ -1,7 +1,7 @@
 ---
 title: Unterstützung bei Großbrand in Bootshaus
 date: 2021-01-31 20:17:25
-thumbnail: img/einsaetze/2021/0000.jpg
+thumbnail: img/2021-0000-00.jpg
 ---
 
 Am Freitag, den 29.01.2021 war die FF Eppendorf zeitintensiv beim Vollbrand eines Bootshauses (Feuer 2. Alarm) im Stadtteil Fuhlsbüttel eingesetzt.

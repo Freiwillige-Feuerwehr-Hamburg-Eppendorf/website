@@ -1,7 +1,7 @@
 ---
 title: 39 Kräfte über 13 Stunden im Einsatzmarathon
 date: 2019-08-09 16:46:51
-thumbnail: img/einsaetze/2019/0010.jpg
+thumbnail: img/2019-0010-00.jpg
 ---
 
 Hamburg Volkspark, Eidelstedt, Wilhelmsburg, LKW-Unfall, Dachstuhlbrand, Kampfmittelfund, 08.08.2019

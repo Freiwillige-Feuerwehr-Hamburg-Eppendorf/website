@@ -1,7 +1,7 @@
 ---
 title: Einsätze durch Sturmtief Pit
 date: 2023-02-05
-thumbnail: img/einsaetze/2023/0001.jpg
+thumbnail: img/2023-0001-1.jpg
 ---
 
 Am Freitagmittag des 03.02.2023 erreichte Sturmtief „Pit“ die Hansestadt.  Die Sturmböen erreichten bis zu 90km/h. Der Technische Zug der FF Eppendorf wurde aufgrund der speziellen technischen Ausstattung der FF TH und fachlichem Know-how zweimal für Baumfäll- und Sicherungsmaßnahmen nachgefordert. Aufgrund des jährlichen TÜV’s konnten wir nur 2 Fahrzeuge in Dienst nehmen.

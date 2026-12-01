@@ -1,7 +1,7 @@
 ---
 title: Massiver Baum auf Baugerüst gestürzt
 date: 2026-08-29 18:22:00
-thumbnail: img/einsaetze/2026/0014.jpg
+thumbnail: img/2026-0014-01.jpg
 tag: THM
 ---
 Am Samstag, den 29.08.2026 gegen 18:20 Uhr wurde der gesamte TZ der FF Eppendorf für einen großen Problembaum in den Stadtteil Eidelstedt nachgefordert.

@@ -1,7 +1,7 @@
 ---
 title: Druckerei im Vollbrand
 date: 2019-10-13 00:00:00
-thumbnail: img/einsaetze/2019/0014.jpg
+thumbnail: img/2019-0014-00.jpg
 ---
 
 Hamburg Hohenfelde, Feuer mit 3. Alarm, 07.10.2019

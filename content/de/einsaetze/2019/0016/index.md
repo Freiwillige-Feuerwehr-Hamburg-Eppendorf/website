@@ -1,7 +1,7 @@
 ---
 title: Ausleuchtung für Kampfmittelräumdienst
 date: 2019-10-19 14:44:18
-thumbnail: img/einsaetze/2019/0016.jpg
+thumbnail: img/2019-0016-00.jpg
 ---
 
 Hamburg-Schnelsen, Kampfmittelfund, 16.10.2019

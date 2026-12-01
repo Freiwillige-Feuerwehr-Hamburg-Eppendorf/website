@@ -1,7 +1,7 @@
 ---
 title: Lenzen einer überlaufenden Sickergrube
 date: 2024-01-28 00:00:00
-thumbnail: img/einsaetze/2024/0001.jpg
+thumbnail: img/2024-0001-01.jpg
 ---
 
 In der Nachwirkung des Unwettertiefs Annelie musste die FF Eppendorf am Mittwochmittag, den 03.01.2024 um kurz nach 13:00 Uhr mit dem gesamten Technischen Zug ausrücken.

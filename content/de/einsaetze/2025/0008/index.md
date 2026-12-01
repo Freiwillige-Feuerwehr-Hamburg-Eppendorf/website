@@ -1,7 +1,7 @@
 ---
 title: Gespaltener Ahorn drohte auf Straße zu stürzen
 date: 2025-05-26 20:08:00
-thumbnail: img/einsaetze/2025/0008.jpg
+thumbnail: img/2025-0008-01.jpg
 tag: DRZF
 ---
 Gespaltener Ahorn drohte auf Straße zu stürzen

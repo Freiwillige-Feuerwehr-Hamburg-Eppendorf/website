@@ -1,7 +1,7 @@
 ---
 title: PKW in Haus gefahren – Einsatzstelle fordert den TZ
 date: 2021-10-17 16:30:44
-thumbnail: img/einsaetze/2021/0016.jpg
+thumbnail: img/2021-0016-00.jpg
 ---
 
 Am Mittwochvormittag, den 13.10.2021 wurde der gesamte TZ der FF Eppendorf mit diversen weiteren Einsatzkräften in den Stadtteil Lurup alarmiert, ein PKW war in einer Nebenstraße in eine Doppelhaushälfte gefahren.

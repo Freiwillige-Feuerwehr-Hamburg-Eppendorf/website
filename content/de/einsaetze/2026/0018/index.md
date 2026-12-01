@@ -1,7 +1,7 @@
 ---
 title: E-Fahrzeug brennt an Tankstelle
 date: 2026-10-30 10:12:00
-thumbnail: img/einsaetze/2026/0018.jpg
+thumbnail: img/2026-0018-01.jpg
 tag: FEU
 ---
 Am Freitagmorgen, dem 30.10.2026, wurden wir mit 2 Fahrzeugen gemeinsam mit dem WLF samt AB-Hafen der TuUW32 als Einsatzmodul Cobra zu einem brennenden E-Fahrzeug an einer Tankstelle im Stadtteil Rahlstedt nachgefordert.

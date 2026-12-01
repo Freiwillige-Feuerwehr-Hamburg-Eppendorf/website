@@ -1,7 +1,7 @@
 ---
 title: Teileinsturz an Hausecke
 date: 2025-09-18 13:42:00
-thumbnail: img/einsaetze/2025/0020.jpg
+thumbnail: img/2025-0020-01.jpg
 tag: TH
 ---
 Am frühen Donnerstagnachmittag, den 18.09.2025 gegen 13:40 Uhr wurde der gesamte Technische Zug in die Geschwister-Scholl-Straße mit dem Meldebild „Haus droht einzustürzen“ in den Stadtteil Eppendorf alarmiert.

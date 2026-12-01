@@ -1,7 +1,7 @@
 ---
 title: Eingeklemmter Aufzugmonteur
 date: 2018-08-05 00:00:00
-thumbnail: img/einsaetze/2018/0004.jpg
+thumbnail: img/2018-0004-00.jpg
 ---
 
 Hamburg Eppendorf, 02.08.2018, 11.52 Uhr, Abgestürzter Aufzug, Kellinghusenstraße

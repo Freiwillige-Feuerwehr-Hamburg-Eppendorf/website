@@ -1,7 +1,7 @@
 ---
 title: Unwetter über Hamburger Nordwesten
 date: 2019-09-01 18:00:00
-thumbnail: img/einsaetze/2019/0012.jpg
+thumbnail: img/2019-0012-00.jpg
 ---
 
 Hamburg Niendorf, Schnelsen, Alsterdorf, Wasser, 27.08.2019

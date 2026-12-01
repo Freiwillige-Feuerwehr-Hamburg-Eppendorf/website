@@ -1,7 +1,7 @@
 ---
 title: Unwetter über dem Hamburger Osten
 date: 2018-05-13 00:00:00
-thumbnail: img/einsaetze/2018/0003.jpg
+thumbnail: img/2018-0003-00.jpg
 ---
 
 Hamburg, 10.05.2018, Wasser in Keller, Baum droht zu fallen, ab 15.00 Uhr

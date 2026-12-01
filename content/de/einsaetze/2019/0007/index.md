@@ -1,7 +1,7 @@
 ---
 title: LKW gerät außer Kontrolle
 date: 2019-07-18 00:00:00
-thumbnail: img/einsaetze/2019/0007.jpg
+thumbnail: img/2019-0007-00.jpg
 ---
 
 Hamburg Finkenwerder, schwerer Verkehrsunfall mit LKW und eingeklemmter Person, 15.07.2019

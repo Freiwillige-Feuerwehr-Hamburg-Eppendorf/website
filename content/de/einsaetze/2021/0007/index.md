@@ -1,7 +1,7 @@
 ---
 title: Tonnenschwerer Ast auf Gebäude gefallen
 date: 2021-06-10 15:52:15
-thumbnail: img/einsaetze/2021/0007.jpg
+thumbnail: img/2021-0007-00.jpg
 ---
 
 In den Mittagstunden am Samstag des 22.05.21 wurde der gesamte Technische Zug der FF Eppendorf nach einzelnen Sturmböen in den Stadtteil Uhlenhorst alarmiert.

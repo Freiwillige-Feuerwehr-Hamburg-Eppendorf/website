@@ -1,7 +1,7 @@
 ---
 title: Großer gespaltener Ahorn drohte umzustürzen
 date: 2025-10-26 14:53:00
-thumbnail: img/einsaetze/2025/0023.jpg
+thumbnail: img/2025-0023-01.jpg
 tag: DRZF
 ---
 Am Sonntagmittag, den 26.10.2025, wurde der gesamte Technische Zug der FF Eppendorf um 14:53 Uhr alarmiert.

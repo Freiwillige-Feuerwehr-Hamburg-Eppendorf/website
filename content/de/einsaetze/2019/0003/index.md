@@ -1,7 +1,7 @@
 ---
 title: Hallenwand drohte umzustürzen
 date: 2019-03-18 00:00:00
-thumbnail: img/einsaetze/2019/0003.jpg
+thumbnail: img/2019-0003-00.jpg
 ---
 
 Hamburg Lurup, Hallenwand droht umzustürzen, 15.03.2019

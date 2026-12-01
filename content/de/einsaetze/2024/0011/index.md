@@ -1,7 +1,7 @@
 ---
 title: Baukran stürzt auf Einfamilienhaus
 date: 2024-12-20 14:25:00
-thumbnail: img/einsaetze/2024/11.jpg
+thumbnail: img/2024-11-01.jpg
 tag: THMANV10
 ---
 Baukran stürzt auf Einfamilienhaus

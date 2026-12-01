@@ -1,7 +1,7 @@
 ---
 title: Aufwändige Konstruktion eines Notdaches
 date: 2025-10-03 13:50:00
-thumbnail: img/einsaetze/2025/0022.jpg
+thumbnail: img/2025-0022-01.jpg
 tag: FEU2MANV5
 ---
 Am Freitag, den 03.10.2025, gegen 13:50 Uhr wurde der gesamte Technische Zug zu einem FEU2MANV2 in den Stadtteil Rotherbaum nachgefordert.  

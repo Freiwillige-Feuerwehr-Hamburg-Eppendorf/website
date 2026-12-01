@@ -1,7 +1,7 @@
 ---
 title: Großfeuer in Billbrook
 date: 2025-07-01 20:33:00
-thumbnail: img/einsaetze/2025/0012.jpg
+thumbnail: img/2025-0012-01.jpg
 tag: FEU3MANV5
 ---
 Am frühen Dienstagabend, den 01.07.2025 wurde der GKW samt LIMA und das LF-TH der FF Eppendorf gemeinsam mit einem WLF mit AB-Hafen samt Umweltdienst der TuUW32 mit dem „Einsatzmodul Cobra“ (Hochdruckschneidlöschgerät) und diversen weiteren Einsatzkräften zu einem Feuer 3. Alarm in den Stadtteil Billbrook alarmiert.

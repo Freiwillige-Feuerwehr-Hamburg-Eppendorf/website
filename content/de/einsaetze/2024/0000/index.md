@@ -1,7 +1,7 @@
 ---
 title: Cobra-Einsatz & Dachhautöffnung bei Aulabrand
 date: 2024-01-24 00:00:00
-thumbnail: img/einsaetze/2024/0000.jpg
+thumbnail: img/2024-0000-1.jpg
 ---
 Cobra-Einsatz & Dachhautöffnung bei Aulabrand
 Das neue Jahr war noch jung, da wurden wir am 01.01.2024 gegen 02:40 Uhr mit dem gesamten Technischen Zug in den Stadtteil Alsterdorf mit dem Stichwort: „Feuer 2. Alarm brennt Dach einer Aula eines Gymnasiums“ nachalarmiert.

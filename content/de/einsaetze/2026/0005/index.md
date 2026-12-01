@@ -1,7 +1,7 @@
 ---
 title: Schwerer Busunfall gegen Baum
 date: 2026-03-26 13:24:00
-thumbnail: img/einsaetze/2026/0005.jpg
+thumbnail: img/2026-0005-01.jpg
 tag: THMANV25
 ---
 In Barmbek-Nord ereignete sich am 26.03.2026 gegen 13:00 Uhr ein schwerer Unfall mit einem Bus.

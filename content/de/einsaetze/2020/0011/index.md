@@ -1,7 +1,7 @@
 ---
 title: Dachhautöffnung bei Großbrand
 date: 2020-06-08 16:39:10
-thumbnail: img/einsaetze/2020/0011.jpg
+thumbnail: img/2020-0011-00.jpg
 ---
 
 Am Samstag, den 06.06.2020 war der gesamte Technische Zug der FF Eppendorf zeitintensiv bei einem ausgedehnten Dachstuhlbrand (Feuer 3. Alarm) im Stadtteil Altona gebunden.

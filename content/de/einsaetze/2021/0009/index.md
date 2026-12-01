@@ -1,7 +1,7 @@
 ---
 title: Entrauchung über lange Wegstrecke
 date: 2021-06-20 16:14:02
-thumbnail: img/einsaetze/2021/0009.jpg
+thumbnail: img/2021-0009-00.jpg
 ---
 
 Am Donnerstag, den 17.06.2021 war der Technische Zug der FF Eppendorf über mehrere Stunden nach einem Feuer in einer Umkleide zur Entrauchung eines gefangenen Raumes über lange Wegstrecke in der City-Nord im Stadtteil Alsterdorf im Einsatz.

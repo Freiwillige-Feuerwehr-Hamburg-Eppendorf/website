@@ -1,7 +1,7 @@
 ---
 title: Stammhälfte auf Gebäude gefallen
 date: 2021-10-31 16:23:41
-thumbnail: img/einsaetze/2021/0018.jpg
+thumbnail: img/2021-0018-00.jpg
 ---
 
 In den Abendstunden am Freitag den 22.10.21 wurde der gesamte Technische Zug der FF Eppendorf nach einzelnen Sturmböen in den Stadtteil Rahlstedt alarmiert.

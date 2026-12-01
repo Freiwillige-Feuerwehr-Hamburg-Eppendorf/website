@@ -1,7 +1,7 @@
 ---
 title: Große gespaltene Buche aus Zoogelände auf Straße gefallen
 date: 2025-09-21 14:59:00
-thumbnail: img/einsaetze/2025/0021.jpg
+thumbnail: img/2025-0021-01.jpg
 tag: DRZF
 ---
 Am Sonntagnachmittag, den 21.09.25 um ca. 15:00 Uhr wurde der gesamte Technische Zug der FF Eppendorf in den Stadtteil Stellingen alarmiert.

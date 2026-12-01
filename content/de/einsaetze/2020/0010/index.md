@@ -1,7 +1,7 @@
 ---
 title: Vierstämmiger Baum droht zu fallen
 date: 2020-05-24 16:06:05
-thumbnail: img/einsaetze/2020/0010.jpg
+thumbnail: img/2020-0010-00.jpg
 ---
 
 Am Dienstagnachmittag des 19.05.2020 wurde die FF Eppendorf mit GKW und GWR3 nach HH-Langenhorn gerufen.

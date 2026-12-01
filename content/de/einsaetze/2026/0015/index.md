@@ -1,7 +1,7 @@
 ---
 title: 7,5t-LKW akut umsturzgefährdet / Baum musste abgetragen werden
 date: 2026-09-04 15:39:00
-thumbnail: img/einsaetze/2026/0015.jpg
+thumbnail: img/2026-0015-01.jpg
 tag: THLKW
 ---
 Am Freitag, den 04.09.2026 wurden der GKW und GWR3 der FF Eppendorf gegen 15:40 Uhr in den Stadtteil Sasel alarmiert.

@@ -1,7 +1,7 @@
 ---
 title: Gerüst- und Fassadeneinsturz mit 2 Verschütteten
 date: 2020-03-22 17:17:08
-thumbnail: img/einsaetze/2020/0008.jpg
+thumbnail: img/2020-0008-00.jpg
 ---
 
 Hamburg-St. Pauli, Einsturz, 17.03.2020

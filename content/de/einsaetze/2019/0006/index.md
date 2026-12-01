@@ -1,7 +1,7 @@
 ---
 title: Feuer im UKE
 date: 2019-06-29 00:00:00
-thumbnail: img/einsaetze/2019/0006.jpg
+thumbnail: img/2019-0006-00.jpg
 ---
 
 Hamburg Eppendorf, Feuer, 26.06.2019

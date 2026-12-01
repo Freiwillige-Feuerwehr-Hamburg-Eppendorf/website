@@ -1,7 +1,7 @@
 ---
 title: Mehrere Bäume verkeilt und teilweise abgetragen
 date: 2026-02-03 15:46:00
-thumbnail: img/einsaetze/2026/0003.jpg
+thumbnail: img/2026-0003-01.jpg
 tag: DRZF
 ---
 Am 03. Februar um 15:46 Uhr wurde der gesamte Technische Zug auf Anforderung der 24-DLK (FuRW Sasel) für mehrere große Bäume in den Stadtteil Ohlstedt alarmiert.

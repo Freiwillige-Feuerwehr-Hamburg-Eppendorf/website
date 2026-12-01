@@ -1,7 +1,7 @@
 ---
 title: Brandausbreitung nach Feuer im Restaurant auf St. Pauli
 date: 2025-11-09 21:08:00
-thumbnail: img/einsaetze/2025/0024.jpg
+thumbnail: img/2025-0024-01.jpg
 tag: FEU3MANV5
 ---
 Am Sonntagabend, den 09.11.2025, wurden wir gegen 21:10 Uhr mit dem gesamten Technischen Zug zu einem FEU3 (Feuer 3. Alarm) in den Stadtteil St. Pauli alarmiert.

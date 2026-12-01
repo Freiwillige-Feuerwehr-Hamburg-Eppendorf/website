@@ -1,7 +1,7 @@
 ---
 title: Großer, gespaltener Ahorn drohte umzustürzen
 date: 2021-08-15 16:09:08
-thumbnail: img/einsaetze/2021/0013.jpg
+thumbnail: img/2021-0013-00.jpg
 ---
 
 Am Samstagnachmittag den 31.07.21 wurde der gesamte Technische Zug der FF Eppendorf nach einzelnen Sturmböen in den Hamburger Stadtpark alarmiert.

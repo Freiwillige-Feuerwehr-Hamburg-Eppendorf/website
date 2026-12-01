@@ -1,7 +1,7 @@
 ---
 title: Dachstuhlbrand in Reihenhaus
 date: 2026-06-17 16:01:00
-thumbnail: img/einsaetze/2026/0009.jpg
+thumbnail: img/2026-0009-01.jpg
 tag: FEU2
 ---
 

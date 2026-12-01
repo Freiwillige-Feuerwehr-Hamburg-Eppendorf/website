@@ -1,7 +1,7 @@
 ---
 title: Dachstuhlbrand in Bahrenfeld 
 date: 2025-06-30 21:13:00
-thumbnail: img/einsaetze/2025/0011.jpg
+thumbnail: img/2025-0011-01.jpg
 tag: FEU2NOTF
 ---
 Am Montagabend, den 30.06.2025 gegen 21:15 Uhr wurde das „Einsatzmodul Cobra“ zu einem Dachstuhlbrand eines Mehrfamilienhauses in den Stadtteil Bahrenfeld alarmiert.

@@ -1,7 +1,7 @@
 ---
 title: Vermehrte Einsätze durch Trockenheit und Sturm
 date: 2026-06-27 00:00:00
-thumbnail: img/einsaetze/2026/0010.jpg
+thumbnail: img/2026-0010-01.jpg
 tag: DRZF-Lage
 ---
 Ab Ende Juni 2026 mussten wir vermehrt zu wetterbedingten Einsätzen ausrücken.

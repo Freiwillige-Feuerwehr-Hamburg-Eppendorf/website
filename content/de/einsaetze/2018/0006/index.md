@@ -1,7 +1,7 @@
 ---
 title: Eingeklemmter LKW Fahrer nach Kollision mit Bürogebäude
 date: 2018-09-06 00:00:00
-thumbnail: img/einsaetze/2018/0006.jpg
+thumbnail: img/2018-0006-00.jpg
 ---
 
 Hamburg Altona-Altstadt, LKW-Unfall mit Menschenleben in Gefahr, 03.09.2018, 08.49 Uhr

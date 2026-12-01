@@ -1,7 +1,7 @@
 ---
 title: Großer Baum droht über mehrere Bahngleise zu fallen
 date: 2025-08-06 17:21:00
-thumbnail: img/einsaetze/2025/0015.jpg
+thumbnail: img/2025-0015-01.jpg
 tag: DRZF
 ---
 Am Mittwochnachmittag, den 06.08.25 gegen 17:20 Uhr wurde der gesamte Technische Zug der FF Eppendorf in den Stadtteil Eppendorf alarmiert.

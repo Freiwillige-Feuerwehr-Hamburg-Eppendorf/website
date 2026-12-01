@@ -1,7 +1,7 @@
 ---
 title: Feuer im Dachbereich eines Universitätsgebäudes
 date: 2026-03-31 12:11:00
-thumbnail: img/einsaetze/2026/0006.jpg
+thumbnail: img/2026-0006-01.jpg
 tag: FEU2
 ---
 Nachdem wir bereits am Morgen des 31.03.2026 gemeinsam mit dem Einsatzmodul Cobra zu einem gemeldeten Dachstuhlbrand in den Stadtteil Rotherbaum alarmiert worden waren und dieser glücklicherweise noch in der Ausbreitungsphase gelöscht werden konnte, wurden wir mit etwas Unterbrechung gegen Mittag um 12:10 Uhr erneut mit dem Technischen Zug der FF Eppendorf samt Cobramodul nach Hamburg-Harburg zu einem weiteren Dachstuhlbrand angefordert.

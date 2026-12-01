@@ -1,7 +1,7 @@
 ---
 title: Energieversorgung bei Kampfmittelfund
 date: 2021-07-25 16:04:31
-thumbnail: img/einsaetze/2021/0012.jpg
+thumbnail: img/2021-0012-00.jpg
 ---
 
 Am 14.07.2021 um kurz vor 13:00 Uhr wurde der Technische Zug der FF Eppendorf samt LIMA/GA zur Energieversorgung und Unterstützung bei einem Kampfmittelfund eines Blindgängers in den Stadtteil Ottensen alarmiert.

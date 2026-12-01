@@ -1,7 +1,7 @@
 ---
 title: Dachstuhlbrand in Poppenbüttel
 date: 2026-11-17 18:05:00
-thumbnail: img/einsaetze/2026/0019.jpg
+thumbnail: img/2026-0019-01.jpg
 tag: FEU
 ---
 

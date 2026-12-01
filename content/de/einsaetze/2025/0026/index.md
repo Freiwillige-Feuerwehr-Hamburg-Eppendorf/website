@@ -1,7 +1,7 @@
 ---
 title: Dachstuhlbrand in leerstehendem Haus
 date: 2025-12-26 08:16:00
-thumbnail: img/einsaetze/2025/0026.jpg
+thumbnail: img/2025-0026-01.jpg
 tag: FEU2
 ---
 Am zweiten Weihnachtstag, den 26.12.2025, gegen 08:00 Uhr wurde die FF Eppendorf zusammen von dem Einsatzführungsdienst Ost zu einem Feuer 2. Alarm eines leerstehenden Gebäudes in den Stadtteil Eilbek / Hamm zur taktischen Ventilation (Dachhautöffnung) nachgefordert.

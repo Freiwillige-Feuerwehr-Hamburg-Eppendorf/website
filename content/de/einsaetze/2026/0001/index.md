@@ -1,7 +1,7 @@
 ---
 title: Wetterbedingte Einsätze durch Schnee
 date: 2026-01-09 00:00:00
-thumbnail: img/einsaetze/2026/0001.jpg
+thumbnail: img/2026-0001-01.jpg
 tag: DRZF
 ---
 Beginnend im Zeitraum ab dem 03.01.2026 mit Unterbrechung bis zum 09.01.2026 musste die FF Eppendorf zu mehreren Einsätzen ausrücken.

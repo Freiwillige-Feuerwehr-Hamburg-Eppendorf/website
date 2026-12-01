@@ -1,7 +1,7 @@
 ---
 title: Einsätze durch Sturmtief Eugen
 date: 2021-05-23 15:10:26
-thumbnail: img/einsaetze/2021/0003.jpg
+thumbnail: img/2021-0003-00.jpg
 ---
 
 Am Dienstagnachmittag des 04.05.2021 erreichte Sturmtief „Eugen“ die Hansestadt.

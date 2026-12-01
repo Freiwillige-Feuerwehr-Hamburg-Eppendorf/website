@@ -1,7 +1,7 @@
 ---
 title: Keller vollständig unter Wasser - Premiere für den Spannungswarner
 date: 2026-06-07 13:28:00
-thumbnail: img/einsaetze/2026/0008.jpg
+thumbnail: img/2026-0008-01.jpg
 tag: WASSER
 ---
 Am Sonntagmittag, den 07.06.2026, gegen 13:30 Uhr wurde der gesamte Technische Zug der FF Eppendorf in den Stadtteil Rahlstedt mit dem Spannungswarner und leistungsstarken E-Tauchpumpen nachgefordert.

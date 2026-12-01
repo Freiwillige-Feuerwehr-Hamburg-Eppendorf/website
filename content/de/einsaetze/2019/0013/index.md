@@ -1,7 +1,7 @@
 ---
 title: Dachhautöffnung in der Innenstadt
 date: 2019-10-10 00:00:00
-thumbnail: img/einsaetze/2019/0013.jpg
+thumbnail: img/2019-0013-00.jpg
 ---
 
 Hamburg Altstadt, Feuer ,07.10.2019

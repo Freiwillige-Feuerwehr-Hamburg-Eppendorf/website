@@ -1,7 +1,7 @@
 ---
 title: Unfälle mit Transportmitteln
 date: 2021-06-27 16:29:17
-thumbnail: img/einsaetze/2021/0010.jpg
+thumbnail: img/2021-0010-00.jpg
 ---
 
 Am Donnerstagvormittag, den 17.06.2021 wurde der Technische Zug der FF Eppendorf zu einer technischen Hilfeleistung mit einem Luftfahrzeug in Hamburg-Fuhlsbüttel alarmiert.

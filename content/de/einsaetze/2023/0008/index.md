@@ -1,7 +1,7 @@
 ---
 title: Villenbrand in Neugraben
 date: 2023-09-10
-thumbnail: img/einsaetze/2023/0008.jpg
+thumbnail: img/2023-0008-1.jpg
 ---
 
 Am 08.09.2023 war der gesamte Technische Zug der FF Eppendorf über den Tag bei einem ausgedehnten Villabrand (Feuer 3. Alarm) im Stadtteil Neugraben gebunden.

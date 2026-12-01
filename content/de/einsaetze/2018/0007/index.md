@@ -1,7 +1,7 @@
 ---
 title: Starke Rauchausbreitung erschwert Löschmaßnahmen
 date: 2018-09-11 00:00:00
-thumbnail: img/einsaetze/2018/0007.jpg
+thumbnail: img/2018-0007-00.jpg
 ---
 
 Hamburg Altona-Altstadt, Feuer, 09.09.2018, 18.56 Uhr

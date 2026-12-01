@@ -1,7 +1,7 @@
 ---
 title: Frontalzusammenstoß zwischen LKW und PKW
 date: 2018-12-06 00:00:00
-thumbnail: img/einsaetze/2018/0009.jpg
+thumbnail: img/2018-0009-00.jpg
 ---
 
 Hamburg Fuhlsbüttel, LKW-Unfall mit Menschenleben in Gefahr, 03.12.2018, 06:32 Uhr

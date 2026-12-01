@@ -1,7 +1,7 @@
 ---
 title: Krangestützte Fällungen mit F32 und 23-SEGH
 date: 2026-04-05 14:12:00
-thumbnail: img/einsaetze/2026/0007.jpg
+thumbnail: img/2026-0007-01.jpg
 tag: DRZF
 ---
 Am frühen Nachmittag des 05.04.2026 wurde die FF Eppendorf gegen kurz nach 14:00 Uhr in den Stadtteil Wellingsbüttel von dem anwesenden 24-CDI, der FF Wellingsbüttel und der 23-SEGH alarmiert.

@@ -1,7 +1,7 @@
 ---
 title: Eiche haveriert in Langenhorn
 date: 2019-02-12 18:14:59
-thumbnail: img/einsaetze/2019/0001.jpg
+thumbnail: img/2019-0001-00.jpg
 ---
 
 Hamburg Langenhorn, Ast droht zu fallen, 11.02.2019, 18:43

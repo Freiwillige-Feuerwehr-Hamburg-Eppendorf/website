@@ -1,7 +1,7 @@
 ---
 title: Erneute Einsätze aufgrund von Trockenheit in Kombination mit Sturm
 date: 2026-07-03 00:00:00
-thumbnail: img/einsaetze/2026/0011.jpg
+thumbnail: img/2026-0011-01.jpg
 tag: DRZF-Lage
 ---
 Nur zwei Tage später am 03.07.2026 folgten zwei aufeinanderfolgende Einsätze aufgrund von Trockenheit und Sturm.

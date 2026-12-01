@@ -1,7 +1,7 @@
 ---
 title: Drei Zugeinsätze in 12 Stunden am Werktag
 date: 2023-07-09
-thumbnail: img/einsaetze/2023/0006.jpg
+thumbnail: img/2023-0006-1.jpg
 ---
 
 In der Nachwirkung des Unwettertiefs Lambert am 22./23.06.2023 musste die FF Eppendorf gleich dreimal mit dem gesamten Technischen Zug ausrücken.  

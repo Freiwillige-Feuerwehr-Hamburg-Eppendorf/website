@@ -1,7 +1,7 @@
 ---
 title: Großfeuer in der Billstraße
 date: 2023-04-30
-thumbnail: img/einsaetze/2023/0003.jpg
+thumbnail: img/2023-0003-1.jpg
 ---
 
 Am späten Nachmittag des Ostermontags am 10.04.2023 wurde der gesamte Technische Zug der FF Eppendorf zur Unterstützung bei einem Großbrand in den Stadtteil Rothenburgsort angefordert. In der Billstraße brannte es bereits seit Ostersonntagfrüh gegen kurz vor 5:00 Uhr morgens. Es wurde vor Ort aufgrund des Brandverlaufes nach mehreren Erhöhungen der 6. Alarm ausgelöst!

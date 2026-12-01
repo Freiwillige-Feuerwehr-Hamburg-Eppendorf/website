@@ -1,7 +1,7 @@
 ---
 title: Baugerüst in der Hafencity gesichert
 date: 2019-01-04 00:00:00
-thumbnail: img/einsaetze/2019/0000.jpg
+thumbnail: img/2019-0000-00.jpg
 ---
 
 Hamburg Hafencity, Gerüst droht zu fallen, 01.01.2019, 19:21 Uhr

@@ -1,7 +1,7 @@
 ---
 title: Mehrere Verschüttete nach schwerem Arbeitsunfall
 date: 2023-10-30
-thumbnail: img/einsaetze/2023/0009.jpg
+thumbnail: img/2023-0009-1.jpg
 ---
 
 Am Montagmorgen des 30.10.2023 wurden wir als komplette Einheit gemeinsam mit diversen Einheiten der TuUW32 als schwerer Rüstzug mit dem Einsatzstichwort THVMANV10 um kurz nach 0900 Uhr morgens in die HafenCity alarmiert.

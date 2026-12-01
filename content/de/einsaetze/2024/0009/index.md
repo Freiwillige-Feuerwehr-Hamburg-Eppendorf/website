@@ -1,7 +1,7 @@
 ---
 title: Kampfmittelfund in der Sternschanze
 date: 2024-10-12 18:36:00
-thumbnail: img/einsaetze/2024/0009.jpg
+thumbnail: img/2024-0009-01.jpg
 tag: KMFE
 ---
 

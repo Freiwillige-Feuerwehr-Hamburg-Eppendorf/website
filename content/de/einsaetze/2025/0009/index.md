@@ -1,7 +1,7 @@
 ---
 title: Brennende E-Lok mittels Cobra Schneidlöschsystem gelöscht
 date: 2025-06-06 03:22:00
-thumbnail: img/einsaetze/2025/0009.jpg
+thumbnail: img/2025-0009-01.jpg
 tag: FEUZUG
 ---
 Brennende E-Lok mittels Cobra Schneidlöschsystem gelöscht

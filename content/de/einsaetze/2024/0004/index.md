@@ -1,7 +1,7 @@
 ---
 title: Ausgedehnter Dachstuhlbrand auf Mehrfamilienhaus
 date: 2024-07-29 12:31:00
-thumbnail: img/einsaetze/2024/0004.jpg
+thumbnail: img/2024-0004-01.jpg
 tag: FEU3MANV5
 ---
 

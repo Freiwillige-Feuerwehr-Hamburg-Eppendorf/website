@@ -1,7 +1,7 @@
 ---
 title: Dachhautöffnung beim Großbrand
 date: 2019-08-14 15:10:40
-thumbnail: img/einsaetze/2019/0011.jpg
+thumbnail: img/2019-0011-00.jpg
 ---
 
 Hamburg Eidelstedt, Feuer 4 mit Menschenleben in Gefahr,08.08.2019

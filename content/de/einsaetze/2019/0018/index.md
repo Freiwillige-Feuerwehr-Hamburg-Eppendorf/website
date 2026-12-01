@@ -1,7 +1,7 @@
 ---
 title: Rissbildung im Mauerwerk
 date: 2019-11-10 18:14:51
-thumbnail: img/einsaetze/2019/0018.jpg
+thumbnail: img/2019-0018-00.jpg
 ---
 
 Hamburg-Eilbek, Verpuffung, 30.10.2019

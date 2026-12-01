@@ -1,7 +1,7 @@
 ---
 title: Person unter LKW eingeklemmt
 date: 2021-07-11 17:08:00
-thumbnail: img/einsaetze/2021/0011.jpg
+thumbnail: img/2021-0011-00.jpg
 ---
 
 In den Mittagstunden am Freitag, den 02.07.2021 wurde der Technische Zug der FF Eppendorf zusammen mit diversen weiteren Einsatzkräften der FuRW 16 aus Alsterdorf und der FF Lokstedt als Ergänzungskomponente, dem Feuerwehrkran und weiteren Einheiten der TuUW32, sowie dem Einsatzführungsdienst Ost in den Stadtteil Groß Borstel alarmiert.

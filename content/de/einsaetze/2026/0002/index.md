@@ -1,7 +1,7 @@
 ---
 title: Großfeuer in Autowerkstatt
 date: 2026-01-13 15:18:00
-thumbnail: img/einsaetze/2026/0002.jpg
+thumbnail: img/2026-0002-01.jpg
 tag: FEU3
 ---
 Am Nachmittag des 13. Januars gegen 15:18 Uhr wurden wir mit dem Einsatzmodul Cobra, bestehend aus GKW mit LIMA/GA, LF-TH und dem WLF mit AB-Hafen der Technik- und Umweltschutzwache F32 zum Feuer 3.

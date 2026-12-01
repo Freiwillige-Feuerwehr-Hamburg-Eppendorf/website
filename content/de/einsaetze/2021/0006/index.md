@@ -1,7 +1,7 @@
 ---
 title: Technische Rettung nach Auffahrunfall
 date: 2021-06-06 16:14:51
-thumbnail: img/einsaetze/2021/0006.jpg
+thumbnail: img/2021-0006-00.jpg
 ---
 
 In den frühen Morgenstunden am Freitag, den 21.05.2021 wurde der Technische Zug der FF Eppendorf zusammen mit weiteren Kräften der FuRW 13, 15 samt Tunnelkomponente und der TuUW32 gegen 01:00 Uhr auf die BAB 7 in Richtung Süden in Höhe Anschlussstelle Volkspark alarmiert.

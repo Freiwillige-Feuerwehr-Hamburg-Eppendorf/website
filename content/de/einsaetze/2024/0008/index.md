@@ -1,7 +1,7 @@
 ---
 title: Dachstuhlbrand in Niendorf
 date: 2024-10-11 18:19:00
-thumbnail: img/einsaetze/2024/0008.jpg
+thumbnail: img/2024-0008-01.jpg
 tag: FEU2
 ---
 Am Freitagabend, den 11.10.2024 gegen 18:20 Uhr wurde das "Einsatzmodul Cobra" zu einem Dachstuhlbrand eines Einzelhauses in den Stadtteil Niendorf alarmiert.

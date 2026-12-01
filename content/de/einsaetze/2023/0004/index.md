@@ -1,7 +1,7 @@
 ---
 title: Villenbrand in Winterhude
 date: 2023-05-07
-thumbnail: img/einsaetze/2023/0004.jpg
+thumbnail: img/2023-0004-1.jpg
 ---
 
 Ab dem späten Mittwochabend, den 19.04.2023 war der gesamte Technische Zug der FF Eppendorf über die Nacht bei einem ausgedehnten Villenbrand (Feuer 3. Alarm) im Stadtteil Winterhude gebunden. Gegen kurz nach 22:00 Uhr wurde Rauchentwicklung aus dem Dach einer im Umbau befindlichen dreigeschossigen Villa gemeldet. Wir wurden um kurz vor Mitternacht vom Einsatzführungsdienst A zur Aufnahme des Daches nachgefordert, nachdem das Feuer aufgrund erheblicher Windeinwirkung sich bis in das Dachgeschoss ausgebreitet hatte. Es brannten in der Folge Teile eines Flachdaches und der Mansarde. 

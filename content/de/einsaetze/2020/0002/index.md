@@ -1,7 +1,7 @@
 ---
 title: Ausnahmezustand durch Orkantief Sabine
 date: 2020-02-16 00:00:00
-thumbnail: img/einsaetze/2020/0002.jpg
+thumbnail: img/2020-0002-00.jpg
 ---
 
 Hamburg, Sturmtief Sabine, 09.-11.02.2020

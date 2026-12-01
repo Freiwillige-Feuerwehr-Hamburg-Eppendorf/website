@@ -1,7 +1,7 @@
 ---
 title: Umfangreiche Bergung eines HVV Busses
 date: 2018-08-22 00:00:00
-thumbnail: img/einsaetze/2018/0005.jpg
+thumbnail: img/2018-0005-00.jpg
 ---
 
 Hamburg Neugraben-Fischbeck, Unfall eines HVV-Busses, 19.08.2018, 17:45 Uhr

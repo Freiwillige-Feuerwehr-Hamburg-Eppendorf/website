@@ -1,7 +1,7 @@
 ---
 title: Massive Explosion mit partiellem Gebäudeeinsturz 
 date: 2021-06-13 16:29:08
-thumbnail: img/einsaetze/2021/0008.jpg
+thumbnail: img/2021-0008-00.jpg
 ---
 
 Am Montag, den 31.05.2021 wurden mehrere Löschzüge und Sonderfahrzeuge mit über 100 Einsatzkräfte der Feuerwehr Hamburg in den Stadtteil Barmbek-Süd alarmiert.

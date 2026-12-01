@@ -1,7 +1,7 @@
 ---
 title: Einsätze im Monat August / Lenzen nach Wasserrohrbruch
 date: 2023-09-03
-thumbnail: img/einsaetze/2023/0007.jpg
+thumbnail: img/2023-0007-1.jpg
 ---
 
 Am Vormittag Dienstag, den 15.08.23 wurde der gesamte Technische Zug der FF Eppendorf in den Stadtteil Ohlsdorf nachgefordert.

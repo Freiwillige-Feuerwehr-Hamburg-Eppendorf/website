@@ -1,7 +1,7 @@
 ---
 title: Dachhautöffnung bei Feuer in Langenhorn
 date: 2020-01-18 00:00:00
-thumbnail: img/einsaetze/2020/0000.jpg
+thumbnail: img/2020-0000-00.jpg
 ---
 
 Hamburg-Langenhorn, Feuer, 15.01.2020

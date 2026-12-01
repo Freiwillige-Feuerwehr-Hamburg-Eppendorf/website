@@ -1,7 +1,7 @@
 ---
 title: Ausgedehnter Gebäudebrand in Wohnunterkunft
 date: 2025-04-27 19:20:00
-thumbnail: img/einsaetze/2025/0005.jpg
+thumbnail: img/2025-0005-01.jpg
 tag: FEU2MANV5
 ---
 Ausgedehnter Gebäudebrand in Wohnunterkunft

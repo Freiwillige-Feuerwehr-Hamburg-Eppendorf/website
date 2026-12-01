@@ -1,7 +1,7 @@
 ---
 title: Intensive Sicherungsmaßnahmen bei akuter Einsturzgefahr
 date: 2026-07-23 15:18:00
-thumbnail: img/einsaetze/2026/0012.jpg
+thumbnail: img/2026-0012-01.jpg
 tag: THM
 ---
 Am Donnerstag, den 23.07.2026, wurde um 15:18 Uhr der gesamte Technische Zug durch den Einsatzführungsdienst West für Abstütz- und Sicherungsmaßnahmen in den Stadtteil Altona nachgefordert.

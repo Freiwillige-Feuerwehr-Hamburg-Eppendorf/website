@@ -1,7 +1,7 @@
 ---
 title: Baum auf Dach mit 23-SEGH entfernt
 date: 2026-03-25 10:07:00
-thumbnail: img/einsaetze/2026/0004.jpg
+thumbnail: img/2026-0004-01.jpg
 tag: DRZF
 ---
 Am 25.03.2026 zum frühen Vormittag um kurz nach 10:00 Uhr wurde die FF Eppendorf aufgrund stürmischer Böen zu einem umgestürzten Baum nach Alsterdorf alarmiert.

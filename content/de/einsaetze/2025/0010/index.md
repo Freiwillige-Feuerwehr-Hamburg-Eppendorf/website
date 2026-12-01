@@ -1,7 +1,7 @@
 ---
 title: Große gespaltene Kirsche drohte umzustürzen
 date: 2025-06-06 09:53:00
-thumbnail: img/einsaetze/2025/0010.jpg
+thumbnail: img/2025-0010-01.jpg
 tag: DRZF
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Großbrand in Clubheim
 date: 2021-12-26 17:50:25
-thumbnail: img/einsaetze/2021/0021.jpg
+thumbnail: img/2021-0021-00.jpg
 ---
 
 Am Mittwoch, den 22.12.2021 kam es gegen 09:00 Uhr morgens zu einem Großbrand eines zweigeschossigen Clubheimes mit angeschlossenem Restaurant und Bootshalle, im Stadtteil Fuhlsbüttel.

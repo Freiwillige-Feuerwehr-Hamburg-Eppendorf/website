@@ -1,7 +1,7 @@
 ---
 title: Sicherungsmaßnahmen für herunterfallende Fassadenteile
 date: 2021-03-28 16:07:09
-thumbnail: img/einsaetze/2021/0001.jpg
+thumbnail: img/2021-0001-00.jpg
 ---
 
 Am Samstagnachmittag (27.03.2021) wurde die FF Eppendorf mit dem gesamten Technischen Zug zusammen mit Kräften der FuRW Alsterdorf in den StadtteilEppendorf alarmiert.

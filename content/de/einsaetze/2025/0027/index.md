@@ -1,7 +1,7 @@
 ---
 title: Alte Eiche brennt – Nachforderung zur Fällung
 date: 2025-12-30 23:46:00
-thumbnail: img/einsaetze/2025/0027.jpg
+thumbnail: img/2025-0027-01.jpg
 tag: FEUK
 ---
 In den späten Abendstunden kurz vor Miternacht gegen 23:46 Uhr des 30. Dezembers 2025 wurde der gesamte Technische Zug der FF Eppendorf alarmiert.

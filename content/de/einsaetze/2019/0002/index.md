@@ -1,7 +1,7 @@
 ---
 title: Beleuchtung für Kampfmittelräumdienst
 date: 2019-02-22 00:00:00
-thumbnail: img/einsaetze/2019/0002.jpg
+thumbnail: img/2019-0002-00.jpg
 ---
 
 Hamburg Bramfeld,Bombenentschärfung, 19.02.2019

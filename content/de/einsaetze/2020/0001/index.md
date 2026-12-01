@@ -1,7 +1,7 @@
 ---
 title: Entrauchungsmaßnahmen nach starker Rauchentwicklung
 date: 2020-01-26 13:00:01
-thumbnail: img/einsaetze/2020/0001.jpg
+thumbnail: img/2020-0001-00.jpg
 ---
 
 Hamburg-Altona, Feuer im Keller, 20.01.2020

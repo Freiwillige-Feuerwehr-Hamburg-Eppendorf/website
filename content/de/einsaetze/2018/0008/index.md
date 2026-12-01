@@ -1,7 +1,7 @@
 ---
 title: Entstehender Dachstuhlbrand
 date: 2018-10-19 00:00:00
-thumbnail: img/einsaetze/2018/0008.jpg
+thumbnail: img/2018-0008-00.jpg
 ---
 
 Hamburg Barmbek-Nord,Feuer mit Dachstuhlbrand, 16.10.2018, 11:47 Uhr

@@ -1,7 +1,7 @@
 ---
 title: Umgestürzter Baum in Oberleitungen der Fernbahn
 date: 2026-10-08 15:42:00
-thumbnail: img/einsaetze/2026/0017.jpg
+thumbnail: img/2026-0017-01.jpg
 tag: THZUG
 ---
 Am Donnerstag, den 08.10.2026 wurde der gesamte TZ der FF Eppendorf gemeinsam mit der 23 SEGH gegen 15:42 Uhr in den Stadtteil Tonndorf alarmiert.

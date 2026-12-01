@@ -1,7 +1,7 @@
 ---
 title: Sicherungsmaßnahmen nach Arbeitsunfall auf U-Bahn Baustelle
 date: 2023-06-25
-thumbnail: img/einsaetze/2023/0005.jpg
+thumbnail: img/2023-0005-1.jpg
 ---
 
 Der Montagmorgen des 19.06.2023 begann für unsere Einsatzkräfte unerwartet früh um 2:47 Uhr. Wir wurden durch den B-Dienst Ost zu einem Arbeitsunfall in den 

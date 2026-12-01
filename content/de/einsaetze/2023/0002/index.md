@@ -1,7 +1,7 @@
 ---
 title: Einsätze durch Sturmtief Ulf
 date: 2023-02-19
-thumbnail: img/einsaetze/2023/0002.jpg
+thumbnail: img/2023-0002-1.jpg
 ---
 
 Ab Freitagnachmittag des 17.02.2023 erreichte Sturmtief „Ulf“ die Hansestadt.  Die Sturmböen erreichten bis zu 85km/h in der Spitze. Die FF Eppendorf wurde aufgrund der speziellen technischen Ausstattung als FF TH und Fachkompetenz zweimal für Sägearbeiten und Sicherungsmaßnahmen nachgefordert. Aufgrund des jährlichen TÜV’s waren nur 2 Fahrzeuge und der LIMA in Dienst.

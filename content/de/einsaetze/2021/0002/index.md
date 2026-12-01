@@ -1,7 +1,7 @@
 ---
 title: Baum auf Haus, Sicherungsmaßnahmen erforderlich
 date: 2021-04-11 20:03:12
-thumbnail: img/einsaetze/2021/0002.jpg
+thumbnail: img/2021-0002-00.jpg
 ---
 
 Am Ostermontag, den 05.04.2021 war nach aufkommenden Windböen eines Sturmfeldes mit einer Stärke von bis zu 80km/h im Stadtteil Groß Borstel eine große Birke mit einem Stammdurchmesser von ca.

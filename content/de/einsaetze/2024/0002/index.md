@@ -1,7 +1,7 @@
 ---
 title: Taktische Ventilation bei Villenbrand
 date: 2024-02-02 00:00:00
-thumbnail: img/einsaetze/2024/0002.jpg
+thumbnail: img/2024-0002-01.jpg
 ---
 
 

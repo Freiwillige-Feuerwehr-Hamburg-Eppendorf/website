@@ -1,7 +1,7 @@
 ---
 title: Fliegerbombe in Bahrenfeld gefunden - akute Explosionsgefahr
 date: 2026-09-09 17:39:00
-thumbnail: img/einsaetze/2026/0016.jpg
+thumbnail: img/2026-0016-01.jpg
 tag: KMFE
 ---
 Am späten Mittwochnachmittag, den 09.09.2026, kurz nach 17:30 Uhr wurde der GKW mit LIMA samt GWR3 zu einem Kampfmittelfund einer Fliegerbombe mit Entschärfung in den Stadtteil Bahrenfeld vom Einsatzführungsdienst nachgefordert.  

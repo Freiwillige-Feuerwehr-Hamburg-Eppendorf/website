@@ -1,7 +1,7 @@
 ---
 title: Brennt Dach einer Tischlerei in Bahrenfeld
 date: 2025-07-28 22:54:00
-thumbnail: img/einsaetze/2025/0014.jpg
+thumbnail: img/2025-0014-01.jpg
 tag: FEU2
 ---
 Am Montag, den 28.07.2025 wurden wir gegen 12:45 Uhr mit dem kompletten TZ zu einer umgestürzten Giebelwand in den Stadtteil Ottensen disponiert, unter der 1 Person eingeklemmt war.

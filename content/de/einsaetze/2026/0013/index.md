@@ -1,7 +1,7 @@
 ---
 title: Dachstuhlbrand einer Villa und massive Weide umgestürzt
 date: 2026-07-28 23:55:00
-thumbnail: img/einsaetze/2026/0013.jpg
+thumbnail: img/2026-0013-01.jpg
 tag: DRZF-NF
 ---
 Am 28. Juli um 14:43 Uhr mussten wir mit dem Einsatzmodul Cobra gemeinsam mit der TuUW32 zu einem gemeldeten Dachstuhlbrand in einer Villa im Stadtteil Volksdorf ausrücken.

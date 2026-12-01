@@ -1,7 +1,7 @@
 ---
 title: Baum droht auf Bahngleise zu fallen
 date: 2020-02-23 17:00:17
-thumbnail: img/einsaetze/2020/0003.jpg
+thumbnail: img/2020-0003-00.jpg
 ---
 
 Hamburg-Eppendorf, Baum droht zu fallen, 21.02.2020

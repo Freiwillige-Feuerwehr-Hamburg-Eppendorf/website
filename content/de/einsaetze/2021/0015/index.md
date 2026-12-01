@@ -1,7 +1,7 @@
 ---
 title: Lenz- und Sicherungsmaßnahmen
 date: 2021-10-06 16:18:43
-thumbnail: img/einsaetze/2021/0015.jpg
+thumbnail: img/2021-0015-00.jpg
 ---
 
 Am Freitag, den 10.09.21 wurde die FF Eppendorf mit dem gesamten Technischen Zug zu insgesamt 3 Einsätzen alarmiert.

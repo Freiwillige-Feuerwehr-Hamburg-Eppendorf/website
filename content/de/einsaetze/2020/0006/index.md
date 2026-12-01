@@ -1,7 +1,7 @@
 ---
 title: Baum in schwieriger Lage
 date: 2020-03-08 17:05:51
-thumbnail: img/einsaetze/2020/0006.jpg
+thumbnail: img/2020-0006-00.jpg
 ---
 
 Hamburg-Steilshoop, Baum droht zu fallen, 02.03.2020

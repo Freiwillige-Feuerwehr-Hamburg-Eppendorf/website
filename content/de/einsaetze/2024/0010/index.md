@@ -1,7 +1,7 @@
 ---
 title: Gemeldeter Dachstuhlbrand in Hummelsbüttel
 date: 2024-11-06 13:40:00
-thumbnail: img/einsaetze/2024/0010.jpg
+thumbnail: img/2024-0010-01.jpg
 tag: FEU
 ---
 

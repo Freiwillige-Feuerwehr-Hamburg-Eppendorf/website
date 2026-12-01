@@ -1,7 +1,7 @@
 ---
 title: Großer Baum beschädigt mehrere Autos
 date: 2019-11-01 17:26:01
-thumbnail: img/einsaetze/2019/0017.jpg
+thumbnail: img/2019-0017-00.jpg
 ---
 
 Hamburg-Eimsbüttel, Baum umgestürzt, 17.10.2019

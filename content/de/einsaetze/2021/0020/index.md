@@ -1,7 +1,7 @@
 ---
 title: 40t-Sattelzug auf Bundesautobahn umgestürzt
 date: 2021-12-19 17:21:33
-thumbnail: img/einsaetze/2021/0020.jpg
+thumbnail: img/2021-0020-00.jpg
 ---
 
 Am Freitagmorgen, den 17.12.2021 wurde der Technische Zug der FF Eppendorf zusammen mit weiteren Kräften der FuRW 12, 14, 35 und Spezialkomponenten der TuUW32 gegen kurz vor 07:00 Uhr auf die Bundesautobahn 7 in Richtung Norden in Höhe der Anschlussstelle Othmarschen alarmiert.

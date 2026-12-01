@@ -1,7 +1,7 @@
 ---
 title: Dachstuhlbrand 5. Alarm fordert die FF Eppendorf
 date: 2021-05-26 16:14:48
-thumbnail: img/einsaetze/2021/0004.jpg
+thumbnail: img/2021-0004-00.jpg
 ---
 
 Am Mittwoch, den 12.05.2021 war der gesamte Technische Zug der FF Eppendorf bei einem ausgedehntenDachstuhlbrand (Feuer 5. Alarm) im Stadtteil Eimsbüttel gebunden.

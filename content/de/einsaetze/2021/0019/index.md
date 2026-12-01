@@ -1,7 +1,7 @@
 ---
 title: Explosion mit partiellem Gebäudeeinsturz
 date: 2021-12-12 15:36:45
-thumbnail: img/einsaetze/2021/0019.jpg
+thumbnail: img/2021-0019-00.jpg
 ---
 
 Am Donnerstag, den 02.12.2021 um kurz vor 10 Uhr wurden mehrere Einheiten und Sonderfahrzeuge in den Stadtteil Ottensen alarmiert.
