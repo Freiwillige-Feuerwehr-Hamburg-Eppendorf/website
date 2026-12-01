@@ -9,8 +9,6 @@ from pathlib import Path
 import mimetypes
 
 _TARGET_BASE_PATH: Path = Path('content/de/einsaetze')
-_THUMBNAIL_FULL_BASE_PATH: Path = Path('assets/img/einsaetze')
-_THUMBNAIL_BASE_PATH: Path = Path('img/einsaetze')
 
 _DATE_INPUT_FORMAT: str = '%Y-%m-%dT%H-%M'
 
@@ -153,20 +151,15 @@ def print_content(year: str, content_id: str):
 
 def remove_content(year: str, content_id: str):
     """
-    Remove a content page and its associated thumbnail.
-    
-    Deletes both the content directory and the thumbnail image.
+    Remove a content page including its images and thumbnail.
     
     Args:
         year (str): The year of the content to remove
         content_id (str): The ID of the content to remove
     """
     content_path = _TARGET_BASE_PATH.joinpath(year).joinpath(content_id)
-    thumbnail_path = _THUMBNAIL_FULL_BASE_PATH.joinpath(year).joinpath(f'{content_id}.jpg')
     shutil.rmtree(content_path)
-    os.remove(thumbnail_path)
     print(f'Removed {content_path}')
-    print(f'Removed {thumbnail_path}')
 
 
 def parse_date_from_path(path: Path) -> datetime:
@@ -208,7 +201,6 @@ def copy_images(year: str, content_id: str, input_path: Path):
     """
     Copy JPEG images from an input directory to the content directory.
     
-    The first image found is also copied as a thumbnail.
     All images are renamed according to the pattern: year-contentId-counter.jpg
     Searches recursively through all subdirectories.
     
@@ -238,11 +230,6 @@ def copy_images(year: str, content_id: str, input_path: Path):
         if file_path.is_file():
             mime_type, _ = mimetypes.guess_type(file_path)
             if mime_type and mime_type == 'image/jpeg':
-                if counter == 1:
-                    thumbnail_path = _THUMBNAIL_FULL_BASE_PATH.joinpath(year).joinpath(f'{content_id}.jpg')
-                    shutil.copy(file_path, thumbnail_path)
-                    print(f'Copy Thumbnail {file_path.name} to {thumbnail_path}')
-
                 new_image = image_path.joinpath(f'{year}-{content_id}-{counter:02}.jpg')
                 shutil.copy(file_path, new_image)
                 print(f'Copy {file_path.name} to {new_image}')
@@ -320,7 +307,7 @@ def create_index_file(year: str,
         year (str): The year of the content
         content_id (str): The ID of the content
         date (datetime): The date for the content
-        thumbnail (str): Path to the thumbnail image
+        thumbnail (str): Path to the thumbnail image, relative to the page bundle
         tag (str): The tag for the content
         shortcodes (str): The gallery/image shortcodes
         markdown_content (str, optional): Additional markdown content. Defaults to ''.
@@ -362,8 +349,9 @@ if __name__ == "__main__":
             # Find and read markdown content
             markdown_content = find_markdown_content(input_path)
 
-            thumbnail_path = _THUMBNAIL_BASE_PATH.joinpath(args.year).joinpath(f'{args.id}.jpg')
-            create_index_file(args.year, args.id, date, str(thumbnail_path), tag, shortcodes,
+            # The first image of the page bundle doubles as thumbnail
+            thumbnail = f'img/{args.year}-{args.id}-01.jpg'
+            create_index_file(args.year, args.id, date, thumbnail, tag, shortcodes,
                               markdown_content)
 
     elif args.command == 'print':
