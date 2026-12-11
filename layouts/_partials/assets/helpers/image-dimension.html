@@ -1,0 +1,224 @@
+{{/* Override of Hinode v3.54.20: fallback image as jpg instead of lossless png (site was >6 GB, GitHub Pages limit is 1 GB). */}}
+{{/* 
+    Copyright © 2022 - 2026 The Hinode Team / Mark Dumay. All rights reserved.
+    Use of this source code is governed by The MIT License (MIT) that can be found in the LICENSE file.
+    Visit gethinode.com/license for more details.
+*/}}
+
+{{ $error := false }}
+
+{{/* Initialize arguments */}}
+{{ $args := partial "utilities/InitArgs.html" (dict "structure" "image-dimension" "args" . "group" "partial") }}
+{{ if or $args.err $args.warnmsg }}
+    {{ partial (cond $args.err "utilities/LogErr.html" "utilities/LogWarn.html") (dict 
+        "partial" "assets/helpers/image-dimension.html" 
+        "warnid"  "warn-invalid-arguments"
+        "msg"     "Invalid arguments"
+        "details" ($args.errmsg | append $args.warnmsg)
+        "file"    (or $args.page page).File
+    )}}
+    {{ $error = $args.err }}
+{{ end }}
+
+{{/* An unresolvable image is reported through LogMsg rather than a bare warnf,
+     so the message carries the page that caused it and a warning id. Without
+     the page there is nothing to act on: a site of any size reports a missing
+     file with no way to find the reference to it. Sites that would rather not
+     publish a dead <img> at all set params.debugging.failOnMissingImage, which
+     turns the warning into a build failure. It defaults to false, because
+     referencing an image supplied outside the build — a CDN path, an asset
+     added at deploy time — is legitimate and must keep working. */}}
+{{- $strict := site.Params.debugging.failOnMissingImage | default false -}}
+{{- $logFile := (or $args.page page).File -}}
+
+{{/* Initialize local arguments */}}
+{{- $src := $args.src -}}
+{{- $height := or $args.imageHeight $args.height -}}
+{{- $width := or $args.imageWidth $args.width -}}
+{{- $targetURL := "" -}}
+{{- $bundleSrc := "" -}}
+{{- $set := "" -}}
+
+{{/* Split url into base and anchor when applicable (only relevant for vector images) */}}
+{{- $segments := split $src "#" -}}
+{{- if gt (len $segments) 2 -}}
+    {{- errorf "Invalid path or url: %q" $src -}}
+{{- else if eq (len $segments) 2 }}
+    {{- $src = index $segments 0 -}}
+{{- end -}}
+
+{{/* Identify image provider */}}
+{{ $hook := "" }}
+{{ $account := "" }}
+{{ $container := "" }}
+{{ $rewrite := false }}
+{{ range $provider, $val := site.Params.images }}
+    {{ if not $hook }}    
+        {{ with index $val "host" }}
+            {{ if (findRE . (urls.Parse $src).Hostname) }}
+                {{ $hook = $provider }}
+                {{ with index $val "account" }}{{ $account = . }}{{ end }}
+                {{ with index $val "rewrite" }}{{ $rewrite = . }}{{ end }}
+                {{ with index $val "container" }}{{ $container = . }}{{ end }}
+            {{ end }}
+        {{ end }}
+    {{ end }}
+{{ end }}
+{{ if not $hook }}{{ $hook = "hugo" }}{{ end }}
+
+{{/* Rewrite the origin URL if applicable */}}
+{{ if $rewrite }}
+    {{ $src = partial "assets/helpers/image-rewrite.html" (dict "src" $src "account" $account "container" $container "hook" $hook) }}
+{{ end }}
+
+{{/* Detect static assets — must be computed after any URL rewrite */}}
+{{- $staticPath := strings.TrimPrefix "/static" $src -}}
+{{- $isURL := or (hasPrefix (lower $src) "http://") (hasPrefix (lower $src) "https://") -}}
+{{- $isStatic := and (not $isURL) (fileExists (path.Join "/static" $staticPath)) -}}
+
+{{/* Define image dimensions */}}
+{{ $dims := slice }}
+{{- $res := "" -}}
+{{- $img := "" -}}
+{{- $data := "" -}}
+{{ $transform := "" }}
+{{- if hasSuffix $src "svg" -}}
+    {{- $res = partial "utilities/GetResource.html" (dict "url" $src "page" $args.page) -}}
+    {{ if not $res }}
+        {{- $u := urls.Parse site.BaseURL }}
+        {{- $targetURL := strings.TrimPrefix $u.Path $src -}}
+        {{- $targetURL = strings.TrimPrefix "/static" $src -}}
+        {{- if not (fileExists (path.Join "/static" $targetURL)) -}}
+            {{ partial (cond $strict "utilities/LogErr.html" "utilities/LogWarn.html") (dict
+                "partial" "assets/helpers/image-dimension.html"
+                "warnid"  "warn-missing-image"
+                "msg"     "Cannot find vector image resource"
+                "details" (slice (printf "src: %q" $src) "searched: assets and static")
+                "file"    $logFile
+            )}}
+        {{ else }}
+            {{ $width := string (partial "utilities/GetWidth.html" (dict "path" $targetURL "height" 500)) }}
+            {{ if $width }}
+                {{ $dims = $dims | append (printf "%sx500" $width) }}
+            {{ else }}
+                {{ $dims = $dims | append "500" }}
+            {{ end }}
+        {{ end }}
+    {{ else if eq (string $res.MediaType) "image/svg+xml" }}
+        {{ $data = $res.Content }}
+    {{ else }}
+        {{/* The file resolves, so this is a content error rather than a missing
+             asset — reported, but never escalated by failOnMissingImage. Shares
+             the warning id GetImage already uses for the same condition, so one
+             ignoreLogs entry covers both. */}}
+        {{ partial "utilities/LogWarn.html" (dict
+            "partial" "assets/helpers/image-dimension.html"
+            "warnid"  "warn-unsupported-image"
+            "msg"     (printf "Unsupported media type %q" (string $res.MediaType))
+            "details" (slice (printf "src: %q" $src))
+            "file"    $logFile
+        )}}
+    {{ end }}
+{{ else if and $args.ratio (ne $args.ratio "auto") }}
+    {{/* Keep a matching bare bundle filename relative through the Hugo adapter. */}}
+    {{ if and $args.page (eq $hook "hugo") (not $isStatic) (eq (path.Base $src) $src) }}
+        {{ with $args.page.Resources.Get $src }}
+            {{ if (try .Width).Value }}{{- $bundleSrc = print "./" $src -}}{{ end }}
+        {{ end }}
+    {{ end }}
+    {{ $transform = "fill" }}
+    {{ $dims = partial "assets/helpers/GetDimension.html" (dict "ratio" $args.ratio) }}
+    {{ if not $dims }}{{ errorf "partial [assets/image.html] - Cannot find dimension data: %s" $args.ratio }}{{ end }}
+{{ else if (and $height $width) }}
+    {{ $transform = "fill" }}
+    {{ $dims = slice (printf "%dx%d" $width $height) }}
+{{ else if and (not $args.plain) (not $isStatic) }}
+    {{ $transform = "fit" }}
+    {{- $res := partial "utilities/GetImage.html" (dict "url" $src "page" $args.page) -}}
+    {{ if and $res (not (eq $res.resource nil)) }}
+        {{ $img = $res.resource }}
+        {{ if $res.mirror }}{{ $class = printf "%s mirrorred" $class }}{{ end }}
+
+        {{ $widths := partial "assets/helpers/GetDimension.html" (dict "ratio" "auto") }}
+        {{ range $w := $widths -}}
+            {{ $height = int (math.Round (mul (div (float $w) $img.Width) $img.Height)) }}
+            {{- $dims = $dims | append (printf "%dx%d" (int $w) $height ) -}}
+        {{- end -}}
+    {{ end }}
+{{ end }}
+
+{{/* Derive image width and height */}}
+{{ if not $args.plain }}
+    {{ if $args.portrait }}
+        {{ with $dims }}
+            {{ $newDims := slice }}
+            {{ range $dim := . }}
+                {{ $width = (int (index (split $dim "x") 1)) }}
+                {{ $height = (int (index (split $dim "x") 0)) }}
+                {{- $newDims = $newDims | append (printf "%dx%d" (int $width) $height ) -}}
+            {{ end }}
+            {{ $dims = $newDims }}
+        {{ end }}
+
+        {{ $newWidth := $height }}
+        {{ $newHeight := $width }}
+        {{ $width = $newWidth }}
+        {{ $height = $newHeight }}
+    {{ else  }}
+        {{ with $dims }}
+            {{ range $dim := (. | last 1) }}
+                {{ $width = (int (index (split $dim "x") 0)) }}
+                {{ $height = (int (index (split $dim "x") 1)) }}
+            {{ end }}
+        {{ end }}
+    {{ end }}
+{{ end }}
+
+{{/* Generate image url */}}
+{{ if or (hasSuffix $src "svg") $isStatic $args.plain }}
+    {{/* A plain bundle resource still needs Hugo to publish its original file. */}}
+    {{ if and $args.plain $args.page (not (or $data $isURL $isStatic (hasPrefix $src "/"))) }}
+        {{ with $args.page.Resources.Get $src }}
+            {{- $targetURL = .RelPermalink -}}
+        {{ end }}
+    {{ end }}
+    {{ if not $targetURL }}
+        {{- $targetURL = partial "utilities/GetStaticURL" (dict "url" $staticPath) -}}
+    {{ end }}
+{{ else if (gt (len $dims) 0) }}
+    {{- $targetArgs := dict
+        "page"          $args.page
+        "src"           $src
+        "img"           (partial "utilities/OmitEmpty.html" $img)
+        "dims"          ($dims | last 1)
+        "anchor"        $args.anchor
+        "transform"     $transform
+        "hook"          $hook
+        "format"        "jpg"
+        "include-width" false
+    -}}
+    {{ if $bundleSrc }}
+        {{/* Preserve the existing site-level fallback when a bundle image cannot be processed. */}}
+        {{ with (try (partial "assets/helpers/image-set.html" (merge $targetArgs (dict "src" $bundleSrc)))).Value }}
+            {{- $targetURL = . -}}
+            {{- $src = $bundleSrc -}}
+        {{ end }}
+    {{ end }}
+    {{ if not $targetURL }}
+        {{- $targetURL = partial "assets/helpers/image-set.html" $targetArgs -}}
+    {{ end }}
+    {{ if $args.imageset }}
+        {{- $set = partial "assets/helpers/image-set.html" (dict
+            "page"          $args.page
+            "src"           $src
+            "img"           (partial "utilities/OmitEmpty.html" $img)
+            "dims"          $dims
+            "anchor"        $args.anchor
+            "transform"     $transform
+            "hook"          $hook
+            "include-width" true
+        ) -}}
+    {{ end }}
+{{ end }}
+
+{{ return (dict "target" $targetURL "set" $set "height" $height "width" $width "data" $data) }}
